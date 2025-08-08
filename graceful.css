@@ -1,0 +1,232 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  padding: 20px;
+  margin: 0;
+}
+
+img {
+  width: 300px;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+}
+
+ul, ol {
+  padding-left: 20px;
+  border-radius: 10px;
+}
+
+p {
+  padding: 20px;
+  text-align: center;
+}
+
+
+ .link-list {
+        list-style-type: none;
+        padding: 0;
+      }
+
+.link-list li {
+        margin: 10px 0;
+        font-size: x-large;
+      }
+
+.link-list a {
+        text-decoration: none;
+        font-weight: bold;
+}
+     
+.link-list a:hover {
+        text-decoration: underline;
+      }
+
+.section-links li {
+        line-height: 2;
+}
+
+/*  Strawberry + ALL */
+.pink-theme body {
+        background-color: #fee7ef;
+        color: #333;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+        }
+
+.pink-theme header {
+        background-color: #fee7ef;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.pink-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.pink-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.pink-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.pink-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.pink-theme .icon {
+        margin-right: 6px;
+      }
+
+.pink-theme .section-links {
+        background-color: #ffe4e1;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+      }
+
+.pink-theme .section-links h3 {
+        text-align: center;
+        color: maroon;
+        font-size: x-large;
+      }
+
+.link-list a {
+        color: maroon;
+        text-decoration: none;
+        font-weight: bold;
+}
+     
+.link-list a:hover {
+        text-decoration: underline;
+        color: darkred;
+      }
+
+/* Black Theme  */
+.black-theme body {
+        background-color: #D6C4B0;
+        color: #805b49;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.black-theme header {
+        background-color: #D6C4B0;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.black-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.black-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.black-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.black-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.black-theme a {
+        color: #5d3c2e;
+}
+
+.black-theme .section-links {
+        background-color: #D6C4B0;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.black-theme .section-links h3 {
+        text-align: center;
+        color: #805b49;
+        font-size: x-large;
+      }
+
+      /* Orange Theme  */
+.orange-theme body {
+        background-color: #FFD580;
+        color: #FF9900;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.orange-theme header {
+        background-color: #FFD580;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.orange-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.orange-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.orange-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.orange-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.orange-theme a {
+        color: #A04900;
+}
+
+.orange-theme .section-links {
+        background-color: #FFD580;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.orange-theme .section-links h3 {
+        text-align: center;
+        color: #FF9900;
+        font-size: x-large;
+      }

@@ -1,0 +1,115 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  padding: 20px;
+  margin: 0;
+}
+
+img {
+  width: 300px;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+}
+
+ul, ol {
+  padding-left: 20px;
+  border-radius: 10px;
+}
+
+p {
+  padding: 20px;
+  text-align: center;
+}
+
+
+ .link-list {
+        list-style-type: none;
+        padding: 0;
+      }
+
+.link-list li {
+        margin: 10px 0;
+        font-size: x-large;
+      }
+
+.link-list a {
+        text-decoration: none;
+        font-weight: bold;
+}
+     
+.link-list a:hover {
+        text-decoration: underline;
+      }
+
+.section-links li {
+        line-height: 2;
+}
+
+.salad-theme body {
+        background-color: #8bc18b;
+        color: #333;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+        }
+
+.salad-theme header {
+        background-color: #8bc18b;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.salad-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.salad-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.salad-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.salad-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.salad-theme .icon {
+        margin-right: 6px;
+      }
+
+.salad-theme .section-links {
+        background-color: #8bc18b;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+      }
+
+.salad-theme .section-links h3 {
+        text-align: center;
+        color: #074300;
+        font-size: x-large;
+      }
+
+.link-list a {
+        color: #074300;
+        text-decoration: none;
+        font-weight: bold;
+}
+     
+.link-list a:hover {
+        text-decoration: underline;
+        color: #074300;
+      }

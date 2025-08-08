@@ -1,0 +1,339 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  padding: 20px;
+  margin: 0;
+}
+
+img {
+  width: 300px;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+}
+
+ul, ol {
+  padding-left: 20px;
+  border-radius: 10px;
+}
+
+p {
+  padding: 20px;
+  text-align: center;
+}
+
+
+ .link-list {
+        list-style-type: none;
+        padding: 0;
+      }
+
+.link-list li {
+        margin: 10px 0;
+        font-size: x-large;
+      }
+
+.link-list a {
+        text-decoration: none;
+        font-weight: bold;
+}
+     
+.link-list a:hover {
+        text-decoration: underline;
+      }
+
+.section-links li {
+        line-height: 2;
+}
+
+/* Chocolate Fudge Theme  */
+.brown-theme body {
+        background-color: #d2b48c;
+        color: #4b2e2e;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.brown-theme header {
+        background-color: #d2b48c;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.brown-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.brown-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.brown-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.brown-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.brown-theme a {
+        color: #5c2e00;
+}
+
+.brown-theme .section-links {
+        background-color: #d2b48c;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.brown-theme .section-links h3 {
+        text-align: center;
+        color: #4b2e2e;
+        font-size: x-large;
+      }
+
+/* Green Theme  */
+.green-theme body {
+        background-color: #accc9b;
+        color: #0d4200;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.green-theme header {
+        background-color: #accc9b;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.green-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.green-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.green-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.green-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.green-theme a {
+        color: #083300;
+}
+
+.green-theme .section-links {
+        background-color: #accc9b;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.green-theme .section-links h3 {
+        text-align: center;
+        color: #0d4200;
+        font-size: x-large;
+      }
+
+
+/* Yellow Theme  */
+.yellow-theme body {
+        background-color: #faff96;
+        color: #9b9600;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.yellow-theme header {
+        background-color: #faff96;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.yellow-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #ffffff;
+        margin: 0;
+      }
+
+.yellow-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.yellow-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.yellow-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.yellow-theme a {
+        color: #083300;
+}
+
+.yellow-theme .section-links {
+        background-color: #faff96;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.yellow-theme .section-links h3 {
+        text-align: center;
+        color: #9b9600;
+        font-size: x-large;
+}
+
+/* White Theme  */
+.white-theme body {
+        background-color: #cbffff;
+        color: #61c7f7;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.white-theme header {
+        background-color: #cbffff;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.white-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.white-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.white-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.white-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.white-theme a {
+        color: #000a33;
+}
+
+.white-theme .section-links {
+        background-color: #cbffff;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.white-theme .section-links h3 {
+        text-align: center;
+        color: #61c7f7;
+        font-size: x-large;
+      }
+
+      /* White Theme  */
+.white-theme body {
+        background-color: #FFF8DC;
+        color: #DAA520;
+        font-family: 'Quicksand', sans-serif;
+        margin: 0px;
+}
+
+.white-theme header {
+        background-color: #FFF8DC;
+        padding: 20px;
+        text-align: center;
+        font-size: x-large;
+      }
+
+.white-theme .site-title {
+        font-family: 'Quicksand', serif;
+        font-size: xxx-large;
+        color: #fff;
+        margin: 0;
+      }
+
+.white-theme .intro {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+.white-theme .intro h2 {
+        font-family: 'Quicksand', serif;
+        font-size: x-large;
+        margin-bottom: 10px;
+      }
+
+.white-theme .intro p {
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: x-large;
+      }
+
+.white-theme a {
+        color: #7B3F00;
+}
+
+.white-theme .section-links {
+        background-color: #FFF8DC;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 600px;
+        border-radius: 15px;
+}
+
+.white-theme .section-links h3 {
+        text-align: center;
+        color: #DAA520;
+        font-size: x-large;
+      }
+      
